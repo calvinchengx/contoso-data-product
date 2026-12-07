@@ -42,4 +42,4 @@ target-version = "py312"
 # the engine provides the session, and this product runs on three of them.
 # Declaring pyspark to satisfy a checker would pin a Spark version into a
 # package whose whole claim is that it does not choose one.
-unresolved-import = "ignore"
+import-not-found = "ignore"
